@@ -1,17 +1,23 @@
 <style>
+  /* Container to center the image */
+  .center-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 20px;
+  }
+
   #floating { 
-    animation-name: floating; 
-    animation-duration: 3s; 
-    animation-iteration-count: infinite; 
-    animation-timing-function: ease-in-out; 
-  } 
+    animation: floating 3s ease-in-out infinite; 
+  }
 
   @keyframes floating { 
-    0% { transform: translate(0, 0px); } 
-    50% { transform: translate(0, 15px); } 
-    100% { transform: translate(0, -0px); } 
+    0%, 100% { transform: translateY(0); } 
+    50% { transform: translateY(15px); } 
   }
 </style>
 
-<!-- Replace your_image_url_here with your actual image link -->
-<img id="floating" src="https://files.catbox.moe/8x7seq.jpeg" alt="Floating Image" style="width:200px;">
+<div class="center-wrapper">
+  <img id="floating" src="https://files.catbox.moe/8x7seq.jpeg" alt="Floating Image" style="width:200px;">
+</div>
